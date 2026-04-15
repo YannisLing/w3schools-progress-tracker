@@ -1,0 +1,32 @@
+/* W3Schools Progress Tracker - styles.css */
+
+/* 复选框容器样式 */
+.progress-checkbox-container {
+  display: inline-block;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* 复选框样式 */
+.progress-checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #4CAF50;
+  margin: 0;
+}
+
+/* 确保复选框与链接文本对齐 */
+a .progress-checkbox-container {
+  vertical-align: middle;
+}
+
+/* 当复选框被选中时的样式 */
+.progress-checkbox:checked {
+  background-color: #4CAF50;
+}
+
+/* 悬停效果 */
+.progress-checkbox:hover {
+  opacity: 0.8;
+}

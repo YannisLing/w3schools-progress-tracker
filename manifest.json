@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "W3Schools Progress Tracker",
+  "version": "1.0",
+  "description": "Track your learning progress on W3Schools by adding checkboxes to the tutorial sidebar",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.w3schools.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+
+}
